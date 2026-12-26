@@ -1,5 +1,5 @@
 # Duplicate File Finder
-A PowerShell utility that identifies duplicate files in the Windows Downloads folder using SHA-256 hashing.
+A PowerShell script that identifies duplicate files in the Windows Downloads folder using SHA-256 hashing.
 
 ## Overview
 Duplicate files can consume unnecessary storage space and make file organization more difficult. This script recursively scans the Downloads directory, calculates SHA-256 hashes, and identifies files with matching hashes.
@@ -25,5 +25,5 @@ Duplicate files can consume unnecessary storage space and make file organization
 ## Compatibility
 Designed for Windows systems with PowerShell support.
 
-## Deletion Notice
-This utility identifies and reports duplicate files. It does not automatically delete files.
+## Deletion
+This script identifies and reports duplicate files. It does not automatically delete files.
